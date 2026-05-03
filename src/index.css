@@ -1,0 +1,39 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  text-align: center;
+}
+
+.input {
+  padding: 10px;
+  margin: 5px;
+  width: 80%;
+}
+
+.button {
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.form {
+  margin: 20px 0;
+}
+
+.card {
+  background: white;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 8px;
+}
+
+.list {
+  margin-top: 20px;
+}
