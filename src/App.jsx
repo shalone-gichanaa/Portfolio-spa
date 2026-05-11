@@ -1,6 +1,6 @@
 import { useState } from "react";
 import SearchBar from "./components/SearchBar";
-import AddProjectForm from "./components/AddProjectForm";
+import AddProjectForm from "./components/ProjectForm";
 import ProjectList from "./components/ProjectList";
 import "./index.css";
 

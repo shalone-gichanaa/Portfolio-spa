@@ -1,7 +1,7 @@
  # 🌐 Portfolio SPA - React Project Showcase
 
 A modern Single Page Application (SPA) built with React that allows users to showcase, add, and search projects dynamically. This project demonstrates component-based architecture, state management using hooks, and responsive UI design.
-
+git pull origin main --rebase
 
 ## 🚀 Features
 
